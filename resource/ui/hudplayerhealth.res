@@ -86,7 +86,7 @@
 		"enabled"		"1"
 		"labelText"		"%Health%"
 		"textAlignment"	"center"	
-		"font"			"HudClassHealth"
+		"font"			"VeraSerifRegular16"
 		"fgcolor"		"TanDark"
 	}
 	"PlayerStatusMaxHealthValue"
